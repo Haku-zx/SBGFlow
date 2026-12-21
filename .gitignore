@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Model weights
+params/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Datasets
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pkl
+*.csv
+*.parquet
+
+# Experimental outputs
+logs/
+runs/
+outputs/
+results/
+wandb/
+*.log
+
+# Documents
+*.doc
+*.docx
+*.pdf
+*.xlsx
+*.pptx
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Private files
+*.pem
+*.key
+credentials.json
+auth.json
+
+# System
+Thumbs.db
+.DS_Store
